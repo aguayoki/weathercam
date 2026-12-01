@@ -1,0 +1,14 @@
+# Archivos generados en producción (Web)
+web/database.sqlite
+web/status.json
+web/shoot.cmd
+web/debug_tracker.txt
+web/list_*.txt
+web/latest.jpg
+web/imagenes/*.jpg
+web/timelapse/*.mp4
+web/timelapse/*.zip
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

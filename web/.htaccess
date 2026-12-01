@@ -1,0 +1,14 @@
+# Bloquear acceso HTTP directo a archivos sensibles
+<FilesMatch "\.(sqlite|db|cmd|log)$">
+    Require all denied
+</FilesMatch>
+
+<Files "status.json">
+    Require all denied
+</Files>
+
+<Files "debug_tracker.txt">
+    Require all denied
+</Files>
+
+Options -Indexes
